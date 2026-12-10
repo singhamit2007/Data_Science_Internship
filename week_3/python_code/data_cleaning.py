@@ -18,7 +18,7 @@ file_path = project_folder / "dataset" / "data.csv"
 df = pd.read_csv(file_path)
 
 
-# Step 8: Handling Missing Values
+# Handling Missing Values
 
 print("\nMissing Values Before Cleaning:")
 print(df.isnull().sum())
@@ -33,7 +33,7 @@ print("\nMissing Values After Cleaning:")
 print(df.isnull().sum())
 
 
-# Step 9: Removing Duplicate Records
+# Removing Duplicate Records
 
 print("\nDuplicates Before Removal:")
 print(df.duplicated().sum())
@@ -45,7 +45,7 @@ print("\nDuplicates After Removal:")
 print(df.duplicated().sum())
 
 
-# Step 10: Correcting Date Format
+# Correcting Date Format
 
 df['Date'] = pd.to_datetime(
     df['Date'].astype(str).str.strip("'\""),
@@ -57,7 +57,7 @@ print("\nCorrected Date Column:")
 print(df['Date'].head(10))
 
 
-# Step 11: Filtering Rows
+# Filtering Rows
 
 # Filter records where Duration is greater than 45
 filtered_data = df[df['Duration'] > 45]
@@ -72,7 +72,7 @@ print("\nRecords with Calories Greater Than 300:")
 print(high_calories)
 
 
-# Step 12: Creating New Columns
+# Creating New Columns
 
 # Calculate calories burned per minute
 df['Calories_per_Minute'] = (
@@ -99,7 +99,7 @@ output_folder = project_folder / "output"
 output_folder.mkdir(exist_ok=True)
 
 
-# Step 13: Data Visualization using Matplotlib
+# Data Visualization using Matplotlib
 
 # Calculate average calories by exercise category
 category_calories = df.groupby('Exercise_Category')['Calories'].mean()
@@ -122,7 +122,7 @@ plt.savefig(output_folder / "01_calories_bar_chart.png")
 plt.show()
 
 
-# Step 14: Scatter Plot using Seaborn
+# Scatter Plot using Seaborn
 
 plt.figure(figsize=(8, 5))
 
@@ -144,7 +144,7 @@ plt.savefig(output_folder / "02_duration_scatter_plot.png")
 plt.show()
 
 
-# Step 15: Histogram using Matplotlib
+# Histogram using Matplotlib
 
 plt.figure(figsize=(8, 5))
 
@@ -161,7 +161,7 @@ plt.savefig(output_folder / "03_calories_histogram.png")
 plt.show()
 
 
-# Step 16: Export Cleaned Dataset
+# Export Cleaned Dataset
 
 df.to_csv(output_folder / "cleaned_data.csv", index=False)
 
