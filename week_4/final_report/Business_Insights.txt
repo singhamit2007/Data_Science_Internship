@@ -1,0 +1,19 @@
+Business Insights and Recommendations
+
+Business Insights
+
+The sales analysis shows total revenue of 118.73 million and total profit of 16.89 million. The business sold approximately 1.13 million units and provided total discounts of 9.21 million.
+
+Paseo is the highest-selling product among the available products. The United States and Canada are the leading countries in terms of sales. The Government segment contributes the largest share of total profit. Monthly sales fluctuate throughout the year, with a noticeable increase around October.
+
+Recommendations
+
+1. Focus on high-performing products such as Paseo to improve overall sales.
+2. Strengthen business operations in high-performing countries.
+3. Maintain strong relationships with the Government segment because of its significant profit contribution.
+4. Analyze monthly sales patterns to improve inventory and sales planning.
+5. Monitor discount strategies to maintain profitability while attracting customers.
+
+Conclusion
+
+The analysis provides useful insights into sales performance, product contribution, country-wise performance, and customer segments. The Power BI dashboard makes it easier to monitor important business metrics and supports data-driven business decisions.
