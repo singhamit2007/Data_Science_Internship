@@ -17,7 +17,7 @@ This project focuses on analyzing business sales data, performing data cleaning 
 
 ## Project Structure
 ```text
-Week-4-Solution/
+Week-4-Data-Visualization-Capstone/
 │
 ├── dataset/
 │   └── Business_Sales_Data.xlsx
