@@ -1,4 +1,4 @@
-# Week 4 – Solution
+# Week 4 – Data Visualization & Capstone Project
 
 ## Project Overview
 This project focuses on analyzing business sales data, performing data cleaning and exploratory data analysis, and creating an interactive Business Sales Dashboard using Power BI.
